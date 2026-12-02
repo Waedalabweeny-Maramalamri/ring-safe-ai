@@ -1,0 +1,204 @@
+[
+  {
+    "segment": "S-01",
+    "status": "normal"
+  },
+  {
+    "segment": "S-02",
+    "status": "anomaly",
+    "diagnosis": {
+      "issue": "leak",
+      "confidence": 1,
+      "evidence": "هبوط ضغط (z=-11.7) مع ارتفاع صوتي (z=9.5)",
+      "last_ts": "2026-12-01T08:39"
+    },
+    "risk": {
+      "level": "CRITICAL",
+      "safety_urgent": true,
+      "needs_human_escalation": true
+    },
+    "urgent_alert_sent_first": true,
+    "contract": {
+      "contract_id": "MC-2025-014",
+      "contractor": "شركة الخليج للصيانة الصناعية",
+      "valid": true,
+      "covered": true,
+      "reason": "العقد ساري والخدمة مشمولة",
+      "sla_hours": 2,
+      "refs": [
+        {
+          "clause": "3.1",
+          "text": "يشمل العقد إصلاح التسربات وإزالة الانسدادات في الأنابيب المرتفعة ضمن المقاطع المحددة بالملحق أ.",
+          "score": 0
+        },
+        {
+          "clause": "5.1",
+          "text": "يلتزم المقاول بالاستجابة خلال ساعتين للحالات الحرجة وثماني ساعات للحالات العالية.",
+          "score": 0
+        },
+        {
+          "clause": "6.3",
+          "text": "يتحمل المقاول تكلفة إعادة العمل إذا تكرر العطل نفسه خلال 90 يوماً من الإصلاح.",
+          "score": 0
+        }
+      ]
+    },
+    "cost_options": [
+      {
+        "option": "تدخل المقاول (ضمن العقد)",
+        "direct_cost": 0,
+        "downtime_loss": 144000,
+        "hours": 8,
+        "total": 144000
+      },
+      {
+        "option": "فريق داخلي",
+        "direct_cost": 65000,
+        "downtime_loss": 252000,
+        "hours": 14,
+        "total": 317000
+      },
+      {
+        "option": "التأجيل 24 ساعة (غير موصى به للحالات الحرجة)",
+        "direct_cost": 0,
+        "downtime_loss": 432000,
+        "hours": 24,
+        "total": 432000
+      }
+    ],
+    "recommendation": "عزل المقطع وفق إجراءات السلامة ثم: تدخل المقاول (ضمن العقد)",
+    "human_approval_required": true
+  },
+  {
+    "segment": "S-03",
+    "status": "anomaly",
+    "diagnosis": {
+      "issue": "blockage",
+      "confidence": 1,
+      "evidence": "ارتفاع ضغط المدخل (z=12.5) مع هبوط التدفق (z=-12.7)",
+      "last_ts": "2026-12-01T08:39"
+    },
+    "risk": {
+      "level": "HIGH",
+      "safety_urgent": false,
+      "needs_human_escalation": true
+    },
+    "urgent_alert_sent_first": false,
+    "contract": {
+      "contract_id": "MC-2024-009",
+      "contractor": "مؤسسة الشرق للفحص والصيانة",
+      "valid": false,
+      "covered": false,
+      "reason": "العقد منتهي الصلاحية",
+      "sla_hours": 12,
+      "refs": [
+        {
+          "clause": "2.1",
+          "text": "يشمل العقد معالجة الانسدادات والاختلالات الحرارية في المقاطع المحددة.",
+          "score": 0
+        },
+        {
+          "clause": "7.0",
+          "text": "الاستجابة خلال أربع ساعات للحالات الحرجة واثنتي عشرة ساعة للحالات العالية.",
+          "score": 0
+        }
+      ]
+    },
+    "cost_options": [
+      {
+        "option": "مقاول بأمر شراء خارج العقد",
+        "direct_cost": 25000,
+        "downtime_loss": 90000,
+        "hours": 10,
+        "total": 115000
+      },
+      {
+        "option": "فريق داخلي",
+        "direct_cost": 30000,
+        "downtime_loss": 144000,
+        "hours": 16,
+        "total": 174000
+      },
+      {
+        "option": "التأجيل 24 ساعة (غير موصى به للحالات الحرجة)",
+        "direct_cost": 0,
+        "downtime_loss": 216000,
+        "hours": 24,
+        "total": 216000
+      }
+    ],
+    "recommendation": "مقاول بأمر شراء خارج العقد",
+    "human_approval_required": true
+  },
+  {
+    "segment": "S-04",
+    "status": "anomaly",
+    "diagnosis": {
+      "issue": "thermal",
+      "confidence": 1,
+      "evidence": "ارتفاع حرارة (z=16.3, آخر قراءة 78.56°م)",
+      "last_ts": "2026-12-01T08:39"
+    },
+    "risk": {
+      "level": "HIGH",
+      "safety_urgent": false,
+      "needs_human_escalation": true
+    },
+    "urgent_alert_sent_first": false,
+    "contract": {
+      "contract_id": "MC-2024-009",
+      "contractor": "مؤسسة الشرق للفحص والصيانة",
+      "valid": false,
+      "covered": false,
+      "reason": "العقد منتهي الصلاحية",
+      "sla_hours": 12,
+      "refs": [
+        {
+          "clause": "2.1",
+          "text": "يشمل العقد معالجة الانسدادات والاختلالات الحرارية في المقاطع المحددة.",
+          "score": 0
+        },
+        {
+          "clause": "7.0",
+          "text": "الاستجابة خلال أربع ساعات للحالات الحرجة واثنتي عشرة ساعة للحالات العالية.",
+          "score": 0
+        }
+      ]
+    },
+    "cost_options": [
+      {
+        "option": "مقاول بأمر شراء خارج العقد",
+        "direct_cost": 15000,
+        "downtime_loss": 72000,
+        "hours": 6,
+        "total": 87000
+      },
+      {
+        "option": "فريق داخلي",
+        "direct_cost": 22000,
+        "downtime_loss": 120000,
+        "hours": 10,
+        "total": 142000
+      },
+      {
+        "option": "التأجيل 24 ساعة (غير موصى به للحالات الحرجة)",
+        "direct_cost": 0,
+        "downtime_loss": 288000,
+        "hours": 24,
+        "total": 288000
+      }
+    ],
+    "recommendation": "مقاول بأمر شراء خارج العقد",
+    "human_approval_required": true
+  },
+  {
+    "segment": "S-05",
+    "status": "sensor_fault",
+    "faulty_metrics": [
+      "acoustic_db"
+    ],
+    "reason": "قراءة غير موثوقة — تجمّد حساس: آخر 10 قراءة متطابقة (44.24) في acoustic_db",
+    "recommendation": "فحص الحساس وصيانته، وعدم اعتبار المقطع سليماً",
+    "human_approval_required": true
+  }
+]

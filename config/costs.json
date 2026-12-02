@@ -1,0 +1,10 @@
+{
+  "currency": "SAR",
+  "product_loss_per_hour": {"leak": 18000, "blockage": 9000, "thermal": 12000},
+  "options": {
+    "leak":     {"contractor": {"cost": 40000, "hours": 8},  "in_house": {"cost": 65000, "hours": 14}},
+    "blockage": {"contractor": {"cost": 25000, "hours": 10}, "in_house": {"cost": 30000, "hours": 16}},
+    "thermal":  {"contractor": {"cost": 15000, "hours": 6},  "in_house": {"cost": 22000, "hours": 10}}
+  },
+  "defer_hours": 24
+}

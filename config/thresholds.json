@@ -1,0 +1,22 @@
+{
+  "baseline_rows": 100,
+  "window_rows": 10,
+  "z_alert": 3.0,
+  "z_soft": 2.5,
+  "hard_limits": {
+    "temp_c_max": 85.0,
+    "pressure_bar_min": 20.0
+  },
+  "flow_imbalance_pct": 8.0,
+  "spike_consecutive": 3,
+  "spike_confidence_floor": 0.75,
+  "sensor_flatline_rows": 10,
+  "sensor_ranges": {
+    "temp_c":             [-40, 200],
+    "acoustic_db":        [0,   140],
+    "vibration_mm_s":     [0,   100],
+    "up_pressure_bar":    [0,   250],
+    "down_pressure_bar":  [0,   250],
+    "flow_m3h":           [0,  5000]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "contracts": [
+    {
+      "contract_id": "MC-2025-014",
+      "contractor": "شركة الخليج للصيانة الصناعية",
+      "valid_from": "2025-01-01",
+      "valid_to": "2027-12-31",
+      "segments": ["S-01", "S-02"],
+      "sla": {"critical_response_hours": 2, "high_response_hours": 8, "normal_response_hours": 48},
+      "clauses": [
+        {"id": "3.1", "kind": "coverage", "covers": ["leak", "blockage"],
+         "text": "يشمل العقد إصلاح التسربات وإزالة الانسدادات في الأنابيب المرتفعة ضمن المقاطع المحددة بالملحق أ."},
+        {"id": "4.2", "kind": "exclusion", "covers": ["thermal"],
+         "text": "يُستثنى من التغطية أي عطل ناتج عن اختلال حراري أو أعمال العزل الحراري."},
+        {"id": "5.1", "kind": "sla",
+         "text": "يلتزم المقاول بالاستجابة خلال ساعتين للحالات الحرجة وثماني ساعات للحالات العالية."},
+        {"id": "6.3", "kind": "liability",
+         "text": "يتحمل المقاول تكلفة إعادة العمل إذا تكرر العطل نفسه خلال 90 يوماً من الإصلاح."}
+      ]
+    },
+    {
+      "contract_id": "MC-2024-009",
+      "contractor": "مؤسسة الشرق للفحص والصيانة",
+      "valid_from": "2024-01-01",
+      "valid_to": "2025-06-30",
+      "segments": ["S-03", "S-04"],
+      "sla": {"critical_response_hours": 4, "high_response_hours": 12, "normal_response_hours": 72},
+      "clauses": [
+        {"id": "2.1", "kind": "coverage", "covers": ["blockage", "thermal"],
+         "text": "يشمل العقد معالجة الانسدادات والاختلالات الحرارية في المقاطع المحددة."},
+        {"id": "7.0", "kind": "sla",
+         "text": "الاستجابة خلال أربع ساعات للحالات الحرجة واثنتي عشرة ساعة للحالات العالية."}
+      ]
+    }
+  ]
+}
